@@ -1,0 +1,15 @@
+{
+  "odv": {
+    "system_settings_screensaver_timeout_enforce": "600"
+  },
+  "disable": [
+    "os_software_update_app_update_enforce",
+    "os_software_update_deferral",
+    "system_settings_software_update_app_update_enforce",
+    "system_settings_software_update_download_enforce",
+    "system_settings_software_update_enforce",
+    "system_settings_critical_update_install_enforce",
+    "system_settings_install_macos_updates_enforce",
+    "system_settings_softwareupdate_current"
+  ]
+}
